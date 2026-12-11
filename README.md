@@ -63,7 +63,7 @@
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Dev-BestOW&theme=tokyo-night&color=3b6ff6&line=3b6ff6&point=ffffff&hide_border=true&area=true)](https://github.com/Dev-BestOW)
+[![Activity Graph](https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/activity-graph.svg)](https://github.com/Dev-BestOW)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/github-contribution-grid-snake-dark.svg" />

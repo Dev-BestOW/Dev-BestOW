@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Generate Snake & Activity Graph
 
 on:
   schedule:
@@ -15,6 +15,17 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate Activity Graph
+        run: node .github/scripts/activity-graph.mjs Dev-BestOW dist/activity-graph.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
