@@ -1,0 +1,61 @@
+name: Profile
+
+on:
+  schedule:
+    - cron: '0 */12 * * *' # 12시간마다
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      # 데이터를 못 가져온 항목은 지난번 생성물을 그대로 쓴다
+      - name: Checkout previous output
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: output
+          path: prev
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Test
+        run: node --test '.github/scripts/test/*.test.mjs'
+
+      - name: Generate SVGs
+        id: gen
+        continue-on-error: true
+        run: node .github/scripts/generate.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit README (최근 글)
+        run: |
+          if ! git diff --quiet README.md; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m '📝 최근 글 갱신' README.md
+            git push
+          fi
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Fail if any data source failed
+        if: steps.gen.outcome == 'failure'
+        run: exit 1
