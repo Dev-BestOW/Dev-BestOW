@@ -44,16 +44,36 @@
 
 </div>
 
-## 05 — 프로젝트 · 도구 · 연락
+## 05 — 프로젝트
 
-- [**BestOW UI**](https://github.com/Dev-BestOW/BestOW-UI) — 한국 서비스를 위한 접근성 검증 React 디자인 시스템 · [문서](https://bestow-ui.com) · [Storybook](https://bestow-ui.com/storybook/)
-- [**korean-seo-skill**](https://github.com/Dev-BestOW/korean-seo-skill) — 네이버 서치어드바이저·구글 Search Central 기준 점검 Claude Code 스킬
-- [**astro-blog**](https://github.com/Dev-BestOW/astro-blog) — 기술 블로그 [jiwon-seok.com](https://jiwon-seok.com) 의 소스
+| 프로젝트 | 한 줄 소개 |
+| --- | --- |
+| [**BestOW UI**](https://github.com/Dev-BestOW/BestOW-UI) | 한국 서비스를 위한 접근성 검증 React 디자인 시스템 — 약관·인증번호·전화·사업자번호·주소 입력, KWCAG 2.2 대응 근거, 대표색 하나로 다크·브랜드 테마 · [문서](https://bestow-ui.com) · [Storybook](https://bestow-ui.com/storybook/) |
+| [**korean-seo-skill**](https://github.com/Dev-BestOW/korean-seo-skill) | 네이버 서치어드바이저·구글 Search Central 기준으로 웹 페이지·사이트맵·RSS·블로그 제목을 점검하는 Claude Code 스킬 |
+| [**astro-blog**](https://github.com/Dev-BestOW/astro-blog) | 기술 블로그 [jiwon-seok.com](https://jiwon-seok.com) 의 소스 (Astro) |
 
-```text
-TypeScript · React · Next.js · Astro · vanilla-extract · Radix UI · Storybook · Vitest · Playwright · axe-core · Claude Code
-```
+## 06 — 도구
 
-블로그 [jiwon-seok.com](https://jiwon-seok.com) · 문서 [bestow-ui.com](https://bestow-ui.com) · npm [@bestow-ui](https://www.npmjs.com/org/bestow-ui)
+<div align="center">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+<br />
+![vanilla-extract](https://img.shields.io/badge/vanilla--extract-DB2777?style=for-the-badge&logo=css&logoColor=white)
+![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
+<br />
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![axe](https://img.shields.io/badge/axe--core-663399?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
+
+</div>
+
+## 07 — 연락
+
+메일 [dev.bestow@gmail.com](mailto:dev.bestow@gmail.com) · 블로그 [jiwon-seok.com](https://jiwon-seok.com) · 문서 [bestow-ui.com](https://bestow-ui.com) · npm [@bestow-ui](https://www.npmjs.com/org/bestow-ui)
 
 <sub>누구나 쓸 수 있는 화면을, 근거와 함께.</sub>
