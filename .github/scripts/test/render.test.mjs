@@ -64,3 +64,11 @@ test('post: 제목이 두 줄이면 설명은 한 줄만 (읽기 → 와 겹치�
   assert.equal(renderPost(long, 'dark').match(/font-size="13"/g).length, 1);
   assert.equal(renderPost({ ...long, title: '짧은 제목' }, 'dark').match(/font-size="13"/g).length, 2);
 });
+
+test('hero: 스와치 위 숫자 라벨은 모두 AA(4.5:1) 이상', async () => {
+  const { contrast } = await import('../lib/theme.mjs');
+  const s = renderHero('light');
+  const pairs = [...s.matchAll(/fill="(#[0-9a-f]{6})"\/>\s*<text[^>]*fill="(#[0-9a-f]{6})">(\d00)</g)];
+  assert.equal(pairs.length, 5);
+  for (const [, bg, fg, k] of pairs) assert.ok(contrast(fg, bg) >= 4.5, `${k}: ${contrast(fg, bg).toFixed(2)}`);
+});

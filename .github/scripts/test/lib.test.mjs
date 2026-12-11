@@ -49,3 +49,9 @@ test('svgDoc 은 접근 가능한 SVG 문서를 만든다', () => {
   assert.match(s, /<desc id="/);
   assert.match(s, /prefers-reduced-motion/);
 });
+
+test('textWidth: 굵은 영문 대문자는 넉넉하게 잡는다 (W 20개가 280px 카드를 넘친다고 판단)', () => {
+  assert.ok(textWidth('W'.repeat(20), 17) > 280);
+  const lines = wrapText('WWWWWWWWWWWWWWWWWWWW MMMMMMMMMMMMMMMMMMMM', 232, 17, 2);
+  for (const l of lines) assert.ok(textWidth(l, 17) <= 232);
+});

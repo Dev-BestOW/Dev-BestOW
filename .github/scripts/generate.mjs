@@ -1,6 +1,6 @@
 // 워크플로가 12시간마다 실행: 숫자·최근 글·활동 그래프 SVG 를 만들고 README 최근 글 구간을 갱신한다.
 // 사용법: GITHUB_TOKEN=... node .github/scripts/generate.mjs
-import { mkdir, writeFile, readFile, copyFile, readdir } from 'node:fs/promises';
+import { mkdir, writeFile, readFile, copyFile, readdir, appendFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { renderStat } from './render/stat.mjs';
@@ -69,6 +69,14 @@ async function keepPrevious(name, prevDir, outDir) {
   for (const f of prev.filter((f) => f.startsWith(PREFIX[name]) && f.endsWith('.svg'))) await copyFile(join(prevDir, f), join(outDir, f));
 }
 
+/** 배포 전에 확인: 꼭 있어야 하는 생성물 중 빠진 것 (글 카드는 최소 1개) */
+export async function missingFiles(outDir) {
+  const have = new Set(await readdir(outDir).catch(() => []));
+  const need = ['components', 'downloads', 'version'].flatMap((n) => MODES.map((m) => `stat-${n}-${m}.svg`))
+    .concat(MODES.map((m) => `activity-graph-${m}.svg`), MODES.map((m) => `post-1-${m}.svg`));
+  return need.filter((f) => !have.has(f));
+}
+
 export async function generate({ outDir, prevDir, readmePath, fetchImpl = fetch, token }) {
   await mkdir(outDir, { recursive: true });
   const failed = [];
@@ -94,5 +102,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   if (!token) throw new Error('GITHUB_TOKEN 이 필요합니다');
   const { failed } = await generate({ outDir: 'dist', prevDir: 'prev', readmePath: 'README.md', token });
   console.log(failed.length ? `실패: ${failed.join(', ')}` : '모두 생성');
-  if (failed.length) process.exitCode = 1;
+  const missing = await missingFiles('dist');
+  if (missing.length) console.error(`배포 중단 — 빠진 파일: ${missing.join(', ')}`);
+  // 워크플로가 배포 여부를 판단한다
+  if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `complete=${missing.length === 0}\n`);
+  if (failed.length || missing.length) process.exitCode = 1;
 }

@@ -3,9 +3,9 @@ export const escapeXml = (s) =>
 
 const isWide = (ch) => /[ᄀ-ᇿ　-鿿가-힯＀-￯—…]/.test(ch);
 
-/** 시스템 폰트 기준 대략적인 글자 폭(px). 한글·CJK 1em, 그 외 0.56em */
-export const textWidth = (s, fontSize) =>
-  [...s].reduce((w, ch) => w + (isWide(ch) ? 1 : ch === ' ' ? 0.3 : 0.56) * fontSize, 0);
+/** 시스템 폰트 기준 대략적인 글자 폭(px). 한글·CJK 1em, 굵은 영문 대문자 넉넉히, 그 외 0.56em */
+const em = (ch) => (isWide(ch) ? 1 : ch === ' ' ? 0.3 : /[WM]/.test(ch) ? 0.95 : /[A-Z0-9]/.test(ch) ? 0.72 : 0.56);
+export const textWidth = (s, fontSize) => [...s].reduce((w, ch) => w + em(ch) * fontSize, 0);
 
 /** 폭 안에서 줄바꿈하고, maxLines 를 넘으면 마지막 줄을 … 로 끝낸다 */
 export function wrapText(s, maxWidth, fontSize, maxLines) {

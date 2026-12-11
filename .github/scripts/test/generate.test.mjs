@@ -75,3 +75,13 @@ test('스크립트 경로 없이(-e) import 해도 죽지 않는다', async () =
   const r = spawnSync(process.execPath, ['--input-type=module', '-e', `await import(${JSON.stringify(url)})`], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr);
 });
+
+test('missingFiles: 배포 전에 빠진 생성물을 알려준다', async () => {
+  const { missingFiles } = await import('../generate.mjs');
+  const p = await setup();
+  await generate({ ...p, fetchImpl: fakeFetch(), token: 't' });
+  assert.deepEqual(await missingFiles(p.outDir), []);
+  const q = await setup();
+  await generate({ ...q, prevDir: join(q.prevDir, 'none'), fetchImpl: fakeFetch(['downloads']), token: 't' });
+  assert.deepEqual(await missingFiles(q.outDir), ['stat-downloads-light.svg', 'stat-downloads-dark.svg']);
+});

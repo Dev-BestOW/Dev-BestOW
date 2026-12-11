@@ -8,7 +8,8 @@ const TYPE = [[12, 400], [16, 400], [20, 600], [30, 700], [36, 700]];
 export function renderHero(mode) {
   const t = themes[mode];
   const sw = SWATCHES.map((k, i) => {
-    const fg = k >= 500 ? '#ffffff' : palette.blue[900];
+    // 500 은 흰 글자 4.38:1 로 AA 미달이라 검정 (4.8:1)
+    const fg = k >= 700 ? '#ffffff' : k === 500 ? '#000000' : palette.blue[900];
     return `<g class="in" style="animation-delay:${0.15 + i * 0.12}s"><rect x="${40 + i * 64}" y="272" width="56" height="44" rx="6" fill="${palette.blue[k]}"/>
 <text x="${46 + i * 64}" y="309" class="mono" font-size="10" fill="${fg}">${k}</text></g>`;
   }).join('\n');
