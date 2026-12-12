@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="180" viewBox="0 0 280 180" role="img" aria-labelledby="sat sad">
+<title id="sat">블로그 글: AI 답변에 내 라이브러리가 나올까 — GEO 첫 측정</title>
+<desc id="sad">2026.12.09 · AI 서비스 3곳에 같은 질문 5개를 넣었습니다. 인용은 Perplexity 3번뿐, 출처는 문서 쪽이 아닌 첫 화면·llms.txt 였습니다.</desc>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="279" height="179" rx="12" fill="#ffffff" stroke="#e9ecef"/>
+<text x="24" y="34" class="mono" font-size="11" letter-spacing="1.5" fill="#666e76">POST · 2026.12.09</text>
+<text x="24" y="66" font-size="17" font-weight="700" fill="#212529">AI 답변에 내 라이브러리가</text>
+<text x="24" y="90" font-size="17" font-weight="700" fill="#212529">나올까 — GEO 첫 측정</text>
+<text x="24" y="128" font-size="13" fill="#495057">AI 서비스 3곳에 같은 질문 5개를…</text>
+<text x="256" y="160" text-anchor="end" font-size="14" fill="#1d42d8">읽기 →</text>
+</svg>

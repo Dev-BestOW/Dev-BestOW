@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="140" viewBox="0 0 280 140" role="img" aria-labelledby="s0t s0d">
+<title id="s0t">COMPONENTS: 64</title>
+<desc id="s0d">한국 전용 입력 포함</desc>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="279" height="139" rx="12" fill="#ffffff" stroke="#e9ecef"/>
+<rect x="24" y="27" width="6" height="6" rx="1" fill="#2554eb"/>
+<text x="38" y="34" class="mono" font-size="11" letter-spacing="1.5" fill="#666e76">COMPONENTS</text>
+<text x="22" y="88" font-size="40" font-weight="700" letter-spacing="-1" fill="#212529">64</text>
+<text x="24" y="116" font-size="13" fill="#495057">한국 전용 입력 포함</text>
+</svg>

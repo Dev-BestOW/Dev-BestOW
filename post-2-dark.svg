@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="180" viewBox="0 0 280 180" role="img" aria-labelledby="s9t s9d">
+<title id="s9t">블로그 글: E2E 테스트 간헐 실패 — hydration 전 클릭과 애니메이션</title>
+<desc id="s9d">2026.12.10 · CI WebKit 에서만 가끔 깨지던 Playwright 사례 세 가지를 CPU 30배 스로틀로 재현하고 고친 기록입니다.</desc>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="279" height="179" rx="12" fill="#1a1b27" stroke="#2a2e45"/>
+<text x="24" y="34" class="mono" font-size="11" letter-spacing="1.5" fill="#8b95c9">POST · 2026.12.10</text>
+<text x="24" y="66" font-size="17" font-weight="700" fill="#e6e9f5">E2E 테스트 간헐 실패 —</text>
+<text x="24" y="90" font-size="17" font-weight="700" fill="#e6e9f5">hydration 전 클릭과…</text>
+<text x="24" y="128" font-size="13" fill="#a9b1d6">CI WebKit 에서만 가끔 깨지던…</text>
+<text x="256" y="160" text-anchor="end" font-size="14" fill="#93b4fd">읽기 →</text>
+</svg>

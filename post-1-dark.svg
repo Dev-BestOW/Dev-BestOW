@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="180" viewBox="0 0 280 180" role="img" aria-labelledby="s7t s7d">
+<title id="s7t">블로그 글: CSS 변수 기본값을 breaking 없이 바꾸기 — 선택 토큰</title>
+<desc id="s7d">2026.12.11 · 입력 칸 테두리 대비 1.3:1 을 고치려고 정의하지 않은 변수와 fallbackVar 로 미리 켜고 2.0 에 바꾼 과정입니다.</desc>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="279" height="179" rx="12" fill="#1a1b27" stroke="#2a2e45"/>
+<text x="24" y="34" class="mono" font-size="11" letter-spacing="1.5" fill="#8b95c9">POST · 2026.12.11</text>
+<text x="24" y="66" font-size="17" font-weight="700" fill="#e6e9f5">CSS 변수 기본값을 breaking</text>
+<text x="24" y="90" font-size="17" font-weight="700" fill="#e6e9f5">없이 바꾸기 — 선택 토큰</text>
+<text x="24" y="128" font-size="13" fill="#a9b1d6">입력 칸 테두리 대비 1.3:1 을…</text>
+<text x="256" y="160" text-anchor="end" font-size="14" fill="#93b4fd">읽기 →</text>
+</svg>
