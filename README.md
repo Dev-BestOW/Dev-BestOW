@@ -29,9 +29,9 @@
 <div align="center">
 
 <!-- POSTS:START -->
-<a href="https://jiwon-seok.com/posts/react-polymorphic-as-type/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="React as prop 타입 — 기존 코드를 깨지 않는 다형성 — 2026.12.16" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/alert-dialog-false-pass-tests/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="React 확인 대화상자 — 거짓으로 통과한 테스트 둘 — 2026.12.14" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/pr-performance-measurement/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="PR 마다 INP·LCP 재기 — Event Timing 측정 — 2026.12.13" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/vanilla-extract-css-comments/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="CSS 번들 3/4 가 주석이었다 — vanilla-extract — 2026.12.17" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/react-polymorphic-as-type/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="React as prop 타입 — 기존 코드를 깨지 않는 다형성 — 2026.12.16" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/alert-dialog-false-pass-tests/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="React 확인 대화상자 — 거짓으로 통과한 테스트 둘 — 2026.12.14" width="32%" /></picture></a>
 <!-- POSTS:END -->
 
 </div>
