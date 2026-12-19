@@ -29,9 +29,9 @@
 <div align="center">
 
 <!-- POSTS:START -->
-<a href="https://jiwon-seok.com/posts/time-slot-picker-radio/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="예약 시간 칸 만들기 — 네이티브 radio 와 접근 가능한 이름 — 2026.12.18" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/vanilla-extract-css-comments/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="CSS 번들 3/4 가 주석이었다 — vanilla-extract — 2026.12.17" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/react-polymorphic-as-type/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="React as prop 타입 — 기존 코드를 깨지 않는 다형성 — 2026.12.16" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/webfont-subset-build-chars/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="웹폰트 용량 줄이기 — 빌드 뒤 쓰인 글자만 남기기 — 2026.12.19" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/time-slot-picker-radio/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="예약 시간 칸 만들기 — 네이티브 radio 와 접근 가능한 이름 — 2026.12.18" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/vanilla-extract-css-comments/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="CSS 번들 3/4 가 주석이었다 — vanilla-extract — 2026.12.17" width="32%" /></picture></a>
 <!-- POSTS:END -->
 
 </div>
