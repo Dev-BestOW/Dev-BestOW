@@ -29,9 +29,9 @@
 <div align="center">
 
 <!-- POSTS:START -->
-<a href="https://jiwon-seok.com/posts/github-actions-cron-delay/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="GitHub Actions cron 지연 — 예약 발행 97번 실측 — 2026.12.21" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/sticky-header-scroll-padding/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="고정 헤더가 포커스를 가릴 때 — scroll-padding-top — 2026.12.20" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/webfont-subset-build-chars/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="웹폰트 용량 줄이기 — 빌드 뒤 쓰인 글자만 남기기 — 2026.12.19" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/korean-ime-enter-combobox/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="한글 입력 중 Enter 가 두 번 처리될 때 — isComposing — 2026.12.22" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/github-actions-cron-delay/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="GitHub Actions cron 지연 — 예약 발행 97번 실측 — 2026.12.21" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/sticky-header-scroll-padding/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="고정 헤더가 포커스를 가릴 때 — scroll-padding-top — 2026.12.20" width="32%" /></picture></a>
 <!-- POSTS:END -->
 
 </div>
