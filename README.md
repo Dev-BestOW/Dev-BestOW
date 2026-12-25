@@ -29,9 +29,9 @@
 <div align="center">
 
 <!-- POSTS:START -->
-<a href="https://jiwon-seok.com/posts/native-switch-select-bundle/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="Radix 없이 Switch 만들기 — 번들 크기 실측 — 2026.12.24" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/resident-number-input/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="주민등록번호 입력 칸 만들기 — 두 칸·가림·붙여넣기 — 2026.12.23" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/korean-ime-enter-combobox/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="한글 입력 중 Enter 가 두 번 처리될 때 — isComposing — 2026.12.22" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/e2e-no-external-requests/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="E2E 테스트가 인터넷에 기대지 않게 — 바깥 요청 감시 — 2026.12.25" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/native-switch-select-bundle/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="Radix 없이 Switch 만들기 — 번들 크기 실측 — 2026.12.24" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/resident-number-input/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="주민등록번호 입력 칸 만들기 — 두 칸·가림·붙여넣기 — 2026.12.23" width="32%" /></picture></a>
 <!-- POSTS:END -->
 
 </div>
