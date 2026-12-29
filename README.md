@@ -29,9 +29,9 @@
 <div align="center">
 
 <!-- POSTS:START -->
-<a href="https://jiwon-seok.com/posts/design-system-pilot-findings/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="디자인 시스템 실제 도입 점검 — 버그 4개와 빈칸 13개 — 2026.12.28" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/mobile-e2e-innerwidth-reflow/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="모바일 E2E 가로 넘침 검사 — innerWidth 함정 — 2026.12.27" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/solo-open-source-security-checklist/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="혼자 운영하는 오픈소스 보안 점검 — 도메인·npm·GitHub — 2026.12.26" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/react-children-only-deploy-only/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="배포에서만 난 React.Children.only 에러 원인 — 2026.12.29" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/design-system-pilot-findings/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="디자인 시스템 실제 도입 점검 — 버그 4개와 빈칸 13개 — 2026.12.28" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/mobile-e2e-innerwidth-reflow/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="모바일 E2E 가로 넘침 검사 — innerWidth 함정 — 2026.12.27" width="32%" /></picture></a>
 <!-- POSTS:END -->
 
 </div>
