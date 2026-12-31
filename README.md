@@ -29,9 +29,9 @@
 <div align="center">
 
 <!-- POSTS:START -->
-<a href="https://jiwon-seok.com/posts/settings-list-row-markup/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="누를 수 있는 설정 목록, 마크업 만드는 법 — 2026.12.30" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/react-children-only-deploy-only/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="배포에서만 난 React.Children.only 에러 원인 — 2026.12.29" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/design-system-pilot-findings/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="디자인 시스템 실제 도입 점검 — 버그 4개와 빈칸 13개 — 2026.12.28" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/adsense-low-value-content/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="애드센스 가치 없는 콘텐츠 거절 후 한 일 — 2026.12.31" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/settings-list-row-markup/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="누를 수 있는 설정 목록, 마크업 만드는 법 — 2026.12.30" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/react-children-only-deploy-only/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="배포에서만 난 React.Children.only 에러 원인 — 2026.12.29" width="32%" /></picture></a>
 <!-- POSTS:END -->
 
 </div>
