@@ -29,9 +29,9 @@
 <div align="center">
 
 <!-- POSTS:START -->
-<a href="https://jiwon-seok.com/posts/ui-library-next-vite-template-css/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="Next.js 기본 템플릿에서 UI 라이브러리가 깨질 때 — 2027.01.01" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/adsense-low-value-content/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="애드센스 가치 없는 콘텐츠 거절 후 한 일 — 2026.12.31" width="32%" /></picture></a>
-<a href="https://jiwon-seok.com/posts/settings-list-row-markup/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="누를 수 있는 설정 목록, 마크업 만드는 법 — 2026.12.30" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/npm-publish-install-check/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-1-light.svg" alt="npm 배포 전 설치해 봐야 보이는 버그 5개 — 2027.01.02" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/ui-library-next-vite-template-css/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-2-light.svg" alt="Next.js 기본 템플릿에서 UI 라이브러리가 깨질 때 — 2027.01.01" width="32%" /></picture></a>
+<a href="https://jiwon-seok.com/posts/adsense-low-value-content/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-dark.svg" /><img src="https://raw.githubusercontent.com/Dev-BestOW/Dev-BestOW/output/post-3-light.svg" alt="애드센스 가치 없는 콘텐츠 거절 후 한 일 — 2026.12.31" width="32%" /></picture></a>
 <!-- POSTS:END -->
 
 </div>
